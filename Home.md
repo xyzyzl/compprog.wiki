@@ -7,3 +7,5 @@ Here you'll find the worst-written solutions to trivial problems that probably h
 ## Codeforces
 
 ## POI
+
+## VTech
