@@ -8,6 +8,7 @@ Here you'll find the worst-written solutions to trivial problems that probably h
 ## Codeforces
 
 ## POI
+[POI Solutions](https://github.com/xyzyzl/hard-cp/wiki/Poland-No-English-Editorial-Solutions)
 
 ## VTech
 [VTech solutions](https://github.com/xyzyzl/hard-cp/wiki/VTech-Solutions)
