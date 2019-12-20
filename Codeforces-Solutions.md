@@ -15,6 +15,8 @@ Very straightforward. Not very fun though, as it was only casework. :frowning:
 
 ## 427C - Checkposts
 
+https://codeforces.com/problemset/problem/427/C
+
 Trivial. Find SCC's and just find the minimum / number of ways to achieve minimum for each head. Make sure to reset the number of ways when you are at a new minimum.
 
 AC first go (barring stupid CE + not removing debugger output)
