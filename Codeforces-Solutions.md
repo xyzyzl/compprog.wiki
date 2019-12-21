@@ -25,3 +25,18 @@ This can be avoided by just using cerr instead of cout for debugger output
 ### Actual Difficulty: 1700
 ### Personal Difficulty: 1600
 Did this to test my Tarjan's implementation / keep it.
+
+## 1278D - Segment Tree
+
+https://codeforces.com/contest/1278/problem/D
+
+First nontrivial question! This is sweepline and DFS. I originally thought this was a 2D coordinate system (which would make the problem MUCH more complicated than it actually is). However, when I saw that it was actually just a line I just went "sweepline time"! We run sweepline to see if there are any overlaps. If there are nested lines we can discount those. We test this by seeing if the right end of the line we are comparing is to the right of the right end of our current line. As this is processed in the order of leftmost lines first, we do not need to consider other scenarios.
+
+At the end we still need to check connectivity. This is literally a 3-line DFS
+
+Mistake I made: I made MAXN 100005 instead of 500005, which caused array to out-of-bounds for larger n. I should probably read the constraints before moving on
+
+### Actual Difficulty: Not given
+### Estimated Difficulty: 1800
+
+Comments: This one was pretty fun and really touched on sweepline (which I haven't done in a hot minute).
