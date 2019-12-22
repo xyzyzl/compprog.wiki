@@ -36,7 +36,7 @@ At the end we still need to check connectivity. This is literally a 3-line DFS
 
 Mistake I made: I made MAXN 100005 instead of 500005, which caused array to out-of-bounds for larger n. I should probably read the constraints before moving on
 
-### Actual Difficulty: Not given
+### Actual Difficulty: 2100
 ### Estimated Difficulty: 1800
 
 Comments: This one was pretty fun and really touched on sweepline (which I haven't done in a hot minute).
