@@ -13,6 +13,20 @@ AC third try.
 ### Personal Difficulty: 1500
 Very straightforward. Not very fun though, as it was only casework. :frowning: 
 
+## 1257E - The Contest
+https://codeforces.com/problemset/problem/1257/E
+
+Pretty difficult in my opinion, we try to maximize the number of numbers that we don't move. The key is to concatenate all of the indices. Do not touch any sorted indices because those could form a correct problemset already. Then we just add the other numbers in in appropriate positions. To *minimize* this number we just take the LIS
+
+AC fourth go \
+1) out of bounds (MAXN = 100k instead of 200k) \
+2) TLE because infinite bin search loop \
+3) TLE because infinite bin search loop \
+4) Changed bin search into set instead of manual impl, AC
+
+### Actual Difficulty - 2000
+### Personal Difficulty - 2200
+
 ## 427C - Checkposts
 
 https://codeforces.com/problemset/problem/427/C
