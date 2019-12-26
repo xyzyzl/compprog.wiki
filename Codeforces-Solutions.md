@@ -54,3 +54,12 @@ Mistake I made: I made MAXN 100005 instead of 500005, which caused array to out-
 ### Estimated Difficulty: 1800
 
 Comments: This one was pretty fun and really touched on sweepline (which I haven't done in a hot minute).
+
+## 1282A - Temporarily unavailable
+
+Honestly the hardest part about the problem was the WiFi. Just do complementary counting - take the amount covered and subtract from the interval. Make sure that left/right bounds are not overflowed.
+
+### Actual Difficulty: 900
+### Estimated Difficulty: 0 lol
+
+Comments: Only did this to check if Chinese WiFi worked since I kind of want to do a Codeforces round later here
