@@ -1,4 +1,4 @@
-## USACO 2013 February Gold - Route design \
+## USACO 2013 February Gold - Route design
 11/20/2019 \
 Estimated CF Rating: 2000
 
@@ -10,7 +10,7 @@ We have a bipartite graph and a bunch of edges and we want to find the maximum v
 
 At the end we simply loop through every vertex (on each side) and find the max.
 
-## USACO 2014 March Gold - Sabotage \
+## USACO 2014 March Gold - Sabotage
 12/2/2019 \
 Estimated CF Rating: 2400
 
@@ -18,7 +18,7 @@ We are minimizing the average. Thus, it suffices to binary search over the avera
 
 At each mid, we check if mid can be put into a contiguous subarray. As we are taking away an average of mid from each index, we can simply loop through while subtracting mid. If the overall is feasible then mid works, else it does not.
 
-##USACO 2014 December Gold - Guard Mark \
+##USACO 2014 December Gold - Guard Mark
 12/1/2019 \
 Estimated CF Rating: 2100
 
@@ -30,7 +30,7 @@ We see that we simply add each cow from another already visited subset to get th
 
 Mistakes included refusing to calculate values that didn't stack up to Mark's height, so the whole thing turned into 0. :cry:
 
-## USACO 2014 December Gold - Marathon \
+## USACO 2014 December Gold - Marathon
 12/1/2019 \
 Estimated CF Rating: 2000
 
@@ -46,7 +46,7 @@ But be sure to update *each* node. I forgot to do this so it took v long for me 
 
 just like how i don't have the stamina to do cp
 
-## USACO 2015 January Gold - Cow Rectangles \
+## USACO 2015 January Gold - Cow Rectangles
 12.12.2019 \
 Estimated CF Difficulty: 1600 \
 
@@ -58,7 +58,7 @@ The total complexity is around O(n^3), which passes. If it ever hits TLE then th
 
 Mistakes I made were: Put an AND sign instead of OR. This should not happen as it took a long time to debug :(
 
-## USACO 2015 January Gold - Moovie Mooving \
+## USACO 2015 January Gold - Moovie Mooving
 12.8.2019 \
 Estimated CF Difficulty: 2100
 
@@ -72,7 +72,19 @@ We see that because N < 20, we can run an exponential-time solution. Thus, we us
 
 Just take the minimum length of __builtin_popcount(mask).
 
-## USACO 2016 February Gold - Circular Barn Revisited \
+## USACO 2015 December Platinum - Max Flow
+1.7.2020 \
+Estimated CF difficulty: 2000
+
+graphs
+
+This is simply LCA. We can use any LCA algorithm to find the LCA between two points in O(lg n) time (my code uses sparse table). It takes O(n lg n) to preprocess, and there are then O(q) queries. Thus we have O((n+q) lg n) time for LCAs. We then store all of the prefix sums over a tree, by adding one on each of the leaves, and subtracting one on the LCA and the parent of the LCA.
+
+To propagate the prefix sums we just process the deepest nodes first and back up to the root.
+
+Comments: fsr i switched up the propagating up part to go from child += parent, it should be the other way around oops. no other mistakes, should store the LCA code so i don't have to steal weird code snippets from cowland
+
+## USACO 2016 February Gold - Circular Barn Revisited
 12.9.2019 \
 Estimated CF Difficulty: 1700
 
@@ -82,7 +94,7 @@ Then at each index i, we loop through all indices j and open the jth door. Then 
 
 Total time is O(n * n^2 k) = O(n^3 k).
 
-## USACO 2016 February Gold - Fenced in \
+## USACO 2016 February Gold - Fenced in
 12.9.2019 \
 Estimated CF Difficulty: 2000
 
@@ -90,7 +102,7 @@ Just run an MST algorithm, but don't store the edges. Instead find the edges whe
 
 Storing the edges = MLE. I did that and got 7/10.
 
-## USACO 2017 January Gold - Cow Navigation \
+## USACO 2017 January Gold - Cow Navigation
 12.10.2019 \
 Estimated CF Difficulty: 1800
 
@@ -102,7 +114,7 @@ Issues (originally): Didn't freeze bessie when she reached (N,N) on only one dir
 
 Total time is O(n^4), which passed in time for me.
 
-## USACO 2017 Open Gold - Bovine Genomics \
+## USACO 2017 Open Gold - Bovine Genomics
 12.13.2019 (unlucky omg) \
 Estimated CF Difficulty: 2500
 
@@ -112,7 +124,7 @@ At first glance it was pretty obvious that this question was a hashable one. You
 
 Well my polynomial hash was definitely poorly constructed and I was too lazy to look for a fix since long code so I just changed the hash function.
 
-## USACO 2017 Open Gold - Modern Art 2 \
+## USACO 2017 Open Gold - Modern Art 2
 12.14.19 \
 Estimated CF Difficulty: 1600 (legit)
 
@@ -126,7 +138,7 @@ For each color, the start index is set as -1 and the end 1 so that start comes b
 
 I got this wrong originally because I failed to account for the -1 case. Just add a stack and push/pop each color. If some color can't be popped off from the end then there's definitely something wrong.
 
-## USACO 2018 February Gold - Taming the Herd \
+## USACO 2018 February Gold - Taming the Herd
 12.14.19 \
 No CF difficulty because I didn't implement it today
 
@@ -140,7 +152,7 @@ dp[i][j][k] = (dp[i-1][x s.t. x is in [0,i)][k-1]) + current index != 0) for all
 
 Output is dp[n-1][j][k] for all j,k
 
-## USACO 2018 Open Gold - Out of Sorts \
+## USACO 2018 Open Gold - Out of Sorts
 12.5.2019 \
 Estimated CF Difficulty: 1800
 
@@ -155,7 +167,7 @@ This can be done with a BIT. This functions as a faster visited array; it stores
 Errors I made:
 1) the answer starts at 1 because we're guaranteed to go through the loop >=1 times.
 
-## USACO 2018 December Gold - Fine Dining \
+## USACO 2018 December Gold - Fine Dining
 11/28/2019 \
 Estimated CF Rating: 1700
 
@@ -166,7 +178,7 @@ Dijkstras but with one catch: We must account for the candy.
 This is not bad. Simply take the original shortest paths.
 Then, we input the haybales. For each haybale, let it lead to a point N+1 with weight (distance to n) - yumminess. Run Dijkstra again on a different distance array, and compare the distances at the end.
 
-## USACO 2018 December Gold - Cowpatibility \
+## USACO 2018 December Gold - Cowpatibility
 11/28/2019 \
 Estimated CF Rating: 2300
 
@@ -183,7 +195,7 @@ unordered_map is better because it processes adds in O(1), while map may take O(
 
 (btw you is in reference to me, because i want to tell my future self about this new geniosity that i have temporarily acquired)
 
-## USACO 2018 December Gold - Teamwork \
+## USACO 2018 December Gold - Teamwork
 11/28/2019 \
 Estimated CF Rating: 1600
 
@@ -194,7 +206,7 @@ Base case: dp[0] = a[0]
 Transition:
 For each cow, loop through previous indices pre which is nonnegative and fits size constraints. If pre is 0 then we have only one team, and we just take the maximum skill value from the team. Otherwise we just add to the total from pre-1 downwards but keep a similar sum.
 
-## 2019 February USACO Gold - Cow Land \
+## 2019 February USACO Gold - Cow Land
 Solved earlier \
 Estimated CF difficulty: 1900
 
@@ -204,7 +216,7 @@ Vanilla HLD but with XOR because problem statement blatantly says to do seg tree
 
 Very big thanks to xiaowuc1 for helping me temporarily acquire geniosity after an arml practice and explaining HLD :)
 
-## 2019 February USACO Gold - Painting the Barn. \
+## 2019 February USACO Gold - Painting the Barn.
 11/17/19 \
 Estimated CF difficulty: 2500
 
