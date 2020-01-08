@@ -102,6 +102,20 @@ Just run an MST algorithm, but don't store the edges. Instead find the edges whe
 
 Storing the edges = MLE. I did that and got 7/10.
 
+## USACO 2016 December Platinum - Team building
+1.7.2020 \
+Estimated CF Difficulty: 2100 
+
+dp, prefix sums
+
+When we see this problem we immediately think of brute forcing. This may in itself motivate DP
+
+Assume we only consider about teams of size k <= K for up to the n <= Nth FJ cow and m <= Mth FP cow. Store this in dp[n][m][k]. To get from state k to state k+1, we can use all of the same groups except add a superior cow at the end. Multiplying this out would be painfully slow, so instead we can use prefix sums. 
+
+We originally set the full dp array to 1. We only care about continuing the dp array on indices where a[n] > b[m]. For each state, we set dp[n+1][m+1][k+1] = 1 because we're considering everything after the current (n, m). Clearly this is insufficient. But when we propagate the prefix sums, the values from current (n, m) will end up being accounted for in everything after the current (n, m). This can be done in O(NMK) time, which is more than enough to pass.
+
+Comments: got WA because put 1e9+7 instead of 1e9+9 as the mod.
+
 ## USACO 2017 January Gold - Cow Navigation
 12.10.2019 \
 Estimated CF Difficulty: 1800
