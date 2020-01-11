@@ -251,3 +251,22 @@ To add a certain block we take prefix sums on arr vertically and proceed horizon
 In the end we choose the two biggest subrectangles (in terms of largest value) across each line i (horizontal or vertical) to get the answer.
 
 Originally did 2D Kadane's but the solution was flawed. The largest + largest mutually exclusive isn't necessarily the largest total combo. As I'm a moron this took around 8 hours to realize.
+
+## 2019 December USACO Gold - Milk Pumping
+1/11/2020 \
+Estimated CF difficulty: 1700
+
+shortest paths
+
+Fix an edge e with minimum weight. We can find all ratios just by considering all edges e' such that flow(e) <= flow(e'). This will ensure that the flow rate of e is used, along with the shortest path from 1 to n. This minimizes the cost.
+
+Also realize that it's not a problem if the shortest path from 1 to N does not go through any edge with flow rate flow(e), as then it will flow through only larger flow rates, and will be covered by a different edge with larger flow rate. This does not impact the answer as we're trying to maximize flow rate / cost.
+
+Finally note that the edges can be looped through in any order, as we're simply comparing different edge weights and do not depend on any of the other edge weights to get the current.
+
+### Comments
+Did not solve this in contest (although it doesn't sound like it). I assumed that N <= 100000, which would severely complicate an O(NM lg N) approach like the one illustrated. I actually came to these ideas during the contest, but then dismissed them for being "too slow", in favor of something like Max Flow Min Cost. 
+
+Thinking back that was totally irrational. Network flow is guaranteed to be off the IOI syllabus anyways, so I don't know why I'd consider it as part of a gold solution.
+
+Would probably say this is the easiest of the three December USACO problems.
