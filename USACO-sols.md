@@ -10,6 +10,17 @@ We have a bipartite graph and a bunch of edges and we want to find the maximum v
 
 At the end we simply loop through every vertex (on each side) and find the max.
 
+## USACO 2013 November Gold - Line of Sight
+1/16/2020 \
+Estimated CF Rating: 2400
+
+Geo
+
+Imagine doing sweepline on a circle. In such a sweepline, we would use start and end central angle to determine which arcs (which can be turned into line segments after flattening the circle). We first draw a haphazard diagram to conclude that the central angle of a point P must be in the interval \ 
+[(angle between x-axis and P) - arccos(R/OP), (angle between x-axis and P) + arccos(R/OP)].
+
+We run the sweepline twice. The first time, we're only setting things up such that we can account for arcs straddling the x-axis (angle value 2pi). The second time, all of the segments will be included, so we can start finding the number of segments at each value of x. 
+
 ## USACO 2014 March Gold - Sabotage
 12/2/2019 \
 Estimated CF Rating: 2400
