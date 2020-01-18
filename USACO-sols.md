@@ -21,6 +21,20 @@ Imagine doing sweepline on a circle. In such a sweepline, we would use start and
 
 We run the sweepline twice. The first time, we're only setting things up such that we can account for arcs straddling the x-axis (angle value 2pi). The second time, all of the segments will be included, so we can start finding the number of segments at each value of x. 
 
+## USACO 2013 December Gold - Vacation Planning (Gold)
+1/18/2020 \
+Estimated CF Rating: 2000
+
+Shortest paths, Being a >=0 IQ human
+
+Silver Vacation can be solved with Floyd Warshall, but unfortunately we can't do that now.
+
+One important change is that each edge must go through some hub. Although we can't use an APSP algorithm anymore, we can still use multiple sources. Just use Dijkstra to find all the shortest paths from and to each hub. For the paths heading toward the hub, we can simply reverse the edge directions.
+
+The minimum for each hub would be sp(src --> hub i) + sp(hub i --> dest). Take the minimum over all hubs.
+
+Be careful for impossible cases, which will have a minimum cost of INF. Don't include it into the final answer.
+
 ## USACO 2014 March Gold - Sabotage
 12/2/2019 \
 Estimated CF Rating: 2400
@@ -29,7 +43,7 @@ We are minimizing the average. Thus, it suffices to binary search over the avera
 
 At each mid, we check if mid can be put into a contiguous subarray. As we are taking away an average of mid from each index, we can simply loop through while subtracting mid. If the overall is feasible then mid works, else it does not.
 
-##USACO 2014 December Gold - Guard Mark
+## USACO 2014 December Gold - Guard Mark
 12/1/2019 \
 Estimated CF Rating: 2100
 
