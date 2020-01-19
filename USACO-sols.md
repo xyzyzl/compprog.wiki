@@ -277,6 +277,14 @@ In the end we choose the two biggest subrectangles (in terms of largest value) a
 
 Originally did 2D Kadane's but the solution was flawed. The largest + largest mutually exclusive isn't necessarily the largest total combo. As I'm a moron this took around 8 hours to realize.
 
+## 2019 US Open Gold - I would walk 500 miles
+1/18/2020 \
+Estimated CF difficulty: 1200
+
+Realize that two cows x,y would walk 2019201997-84x-48y miles to see the other cow. Then we just find the kth pair and put it with n to find the maximal minimal distance.
+
+Or we could realize that this is indeed an adjacency matrix. We find the MST of this matrix with Prim (Kruskal too slow) and find the kth largest edge.
+
 ## 2019 December USACO Gold - Milk Pumping
 1/11/2020 \
 Estimated CF difficulty: 1700
