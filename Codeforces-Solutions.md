@@ -63,3 +63,12 @@ Honestly the hardest part about the problem was the WiFi. Just do complementary 
 ### Estimated Difficulty: 0 lol
 
 Comments: Only did this to check if Chinese WiFi worked since I kind of want to do a Codeforces round later here
+
+## 1294F - Three Paths on a Tree
+
+Generate a diameter of the tree, and for all nodes in the diameter use BFS to find the farthest from any point on the diameter. This point is the third vertex in question (the first two vertices are the edges of the diameter). The number of edges is the number of edges from the closest point (dist) plus the length of the diameter (diam.size - 1).
+
+### Actual Difficulty: 2100
+### Estimated Difficulty: 1900
+
+Comments: Got MLE like 5 times because I traversed the wrong way while generating the diameter; this worked for some reason on the first case but failed on all later cases.
