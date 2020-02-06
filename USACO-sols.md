@@ -303,3 +303,19 @@ Did not solve this in contest (although it doesn't sound like it). I assumed tha
 Thinking back that was totally irrational. Network flow is guaranteed to be off the IOI syllabus anyways, so I don't know why I'd consider it as part of a gold solution.
 
 Would probably say this is the easiest of the three December USACO problems.
+
+## 2020 USACO Gold January - Farmer John Solves 3SUM
+2/5/2020 \
+AMC failure today. never forget
+
+"Glorified prefix sums" - Niyanth Rao
+
+### In-contest progress
+Solve 3sum for all subsets. Find working subsets (easy in O(N^2)) and then use prefix sums to find for all N. 
+
+Prefix sum was a nasty, slow recursion and the finding subsets algo used a set. Both of these issues cost me FOURTEEN test cases.
+
+### What I fixed
+The prefix sum was downsized to one line.
+
+The "find working subsets" was replaced with an array that was supposed to represent a "hash table" without constant factor (and due to laziness). I just frameshifted all indices by 1e6 and ran it similarly.
