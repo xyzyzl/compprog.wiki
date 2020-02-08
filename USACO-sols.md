@@ -319,3 +319,19 @@ Prefix sum was a nasty, slow recursion and the finding subsets algo used a set. 
 The prefix sum was downsized to one line.
 
 The "find working subsets" was replaced with an array that was supposed to represent a "hash table" without constant factor (and due to laziness). I just frameshifted all indices by 1e6 and ran it similarly.
+
+## 2020 USACO Gold January - Springboards
+2/7/2020 \
+DP, data structures
+
+So there's a pretty easy-to-find recurrence. Let dp[i] be the minimum walking distance to get from the origin to point i. Then obviously, for all j s.t. x_2[j] < x_1[i] and y_2[j] < y_1[i], dp[i] = min(dp[i], dp[j] - x_2[j] - y_2[j] + x_1[i] + y_1[i]). This is pretty easy to find out, and I could find it in contest, giving me a solid 5 test cases.
+
+However, the DP turned out to be far too slow to get full credit. The reason for this was because I complete-searched the optimal j value, leading to O(p^2). But reading the constraints, I realized that it had to be O(p lg p) because sorting was obligatory.
+
+As it turns out, sorted data structures such as a map could help with this. It's clear that all we need to do is minimize dp[j] - x_2[j] - y_2[j], as x_1[i] + y_1[i] is held constant. Thus we throw that value in a map, and bind it to y_2[j] as the key because we want to determine these things by y-coordinates (it's already sorted by x-coordinates). 
+
+At each endpoint, we add dp[j] - x_2[j] - y_2[j] to the map.
+
+At each starting point, we essentially find the minimum given from the map in O(lg p).
+
+In the end we just find 2n + optimal dp[j] - x_2[j] - y_2[j], which suffices since we go from some checkpoint to n.
