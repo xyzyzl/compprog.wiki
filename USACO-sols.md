@@ -304,6 +304,20 @@ Thinking back that was totally irrational. Network flow is guaranteed to be off 
 
 Would probably say this is the easiest of the three December USACO problems.
 
+## 2020 USACO Gold January - Time is Mooney
+2/10/2020 \
+No cap hardest problem
+
+"theoretically time can only be less than 1000 :eyes:" -lookcook
+
+### In-contest delusion
+During the contest I was under the delusion that you had to travel through one cycle only and keep yourself stuck there until MC > MB. This turned out to be just another lie. It was also brought to my attention that "theoretically time can only be less than 1000". That motivated a DP solution!
+
+### Out-of-contest realization
+Dynamic programming returned. dp[i][j] = best profit @ i at time j. Transitions are along the edges and updating the max up to 1000. Afterwards we take the best but account for the added cost.
+
+Vague explanation but the code is easier to write than to explain lmao
+
 ## 2020 USACO Gold January - Farmer John Solves 3SUM
 2/5/2020 \
 AMC failure today. never forget
@@ -317,6 +331,8 @@ Prefix sum was a nasty, slow recursion and the finding subsets algo used a set. 
 
 ### What I fixed
 The prefix sum was downsized to one line.
+
+*Update 2/10:* Beautifying the prefix sum didn't do anything but it did make the code shorter.
 
 The "find working subsets" was replaced with an array that was supposed to represent a "hash table" without constant factor (and due to laziness). I just frameshifted all indices by 1e6 and ran it similarly.
 
