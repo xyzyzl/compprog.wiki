@@ -72,3 +72,18 @@ Generate a diameter of the tree, and for all nodes in the diameter use BFS to fi
 ### Estimated Difficulty: 1900
 
 Comments: Got MLE like 5 times because I traversed the wrong way while generating the diameter; this worked for some reason on the first case but failed on all later cases.
+
+## 1265E - Beautiful Mirrors
+
+https://codeforces.com/problemset/problem/1265/E
+
+Typical AIME expected value problem
+
+E_n = 0
+E_i = P(i) E_{i+1} + (1-P(i)) E_0
+find E_0 given values of P(i)
+
+implementing was quite a bad though
+
+### Actual Difficulty: 2100
+### Estimated Difficulty: 2200 because impl
