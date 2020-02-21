@@ -97,6 +97,20 @@ We see that because N < 20, we can run an exponential-time solution. Thus, we us
 
 Just take the minimum length of __builtin_popcount(mask).
 
+## USACO 2015 January Gold - Grass Cownoisseur
+2.21.2020
+
+graphs (namely scc)
+
+notice that the maximum number of visitable vertices in a graph is the longest path over nodes visitable by 1 ending at u and the longest path over nodes that can visit 1 starting at v such that v->u is an edge. calculating this directly is bad because cycles exist.
+
+to get rid of the cycles find the scc's and turn each scc into a vertex with weight (number of nodes initially in the scc). this question then becomes maximum weight path
+
+then this becomes essentially brute force (aka dfs) with memoization
+
+### Comments
+well i got tle at first (12/14) because i didn't tell the program to skip vertices that were known to be non-visitable
+
 ## USACO 2015 December Platinum - Max Flow
 1.7.2020 \
 Estimated CF difficulty: 2000
