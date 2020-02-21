@@ -111,6 +111,19 @@ then this becomes essentially brute force (aka dfs) with memoization
 ### Comments
 well i got tle at first (12/14) because i didn't tell the program to skip vertices that were known to be non-visitable
 
+## USACO 2015 January Silver - Meeting Time
+2.21.2020
+
+graphs, dp
+
+the description is extremely verbose but what we have is essentially a directed graph
+
+we want to see if vertex n is reachable in the same amount of time in two different length regimes
+
+so we just use dp to find if it's reachable for some time at some index
+
+this is feasible because n & each length are less than 100
+
 ## USACO 2015 December Platinum - Max Flow
 1.7.2020 \
 Estimated CF difficulty: 2000
