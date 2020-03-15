@@ -87,3 +87,19 @@ implementing was quite a bad though
 
 ### Actual Difficulty: 2100
 ### Estimated Difficulty: 2200 because impl
+
+## 1227F2 - WA on Test 233
+
+https://codeforces.com/problemset/problem/1227/F2
+
+This is basic combo!
+
+Note that if h(i) = h(i+1) then it doesn't matter what value a(i) takes because it won't affect the balance. 
+
+Thus we only care about values in which h(i) != h(i+1).
+
+We find that indices where a(i) = h(i+1) increase the number of questions answered correctly after frameshift by 1, and indices where a(i) = h(i) increase the number of questions answered correctly before frameshift by 1.
+
+Then just think about it and the AC arrives.
+## Expected difficulty: 2000
+## Actual difficulty: 2400
