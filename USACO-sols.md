@@ -378,3 +378,11 @@ At each endpoint, we add dp[j] - x_2[j] - y_2[j] to the map.
 At each starting point, we essentially find the minimum given from the map in O(lg p).
 
 In the end we just find 2n + optimal dp[j] - x_2[j] - y_2[j], which suffices since we go from some checkpoint to n.
+
+## 2017 USACO Plat, Jan: Building a Tall Barn
+3/20/2020\
+Law of diminishing marginal returns applies because of the shape of the curve
+
+To find the optimal (or closest to k) we binary search for k. The number of cows can be found in terms of the marginal return. MRx^2 + MRx - a_i = 0.
+
+Solve that to find a value close to k, so we fix it to only k cows.
